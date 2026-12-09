@@ -10,7 +10,8 @@
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
-    "images": "node scripts/build-images.mjs"
+    "images": "node scripts/build-images.mjs",
+    "deploy:local": "scripts/deploy-local.sh"
   },
   "dependencies": {
     "@react-three/fiber": "^9.8.2",
