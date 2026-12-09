@@ -5,7 +5,7 @@ export const person = {
   alternateName: "Harry Altunyan",
   givenName: "Haroutyun",
   location: "Los Angeles, California",
-  email: "altunyanharoutyunh93@gmail.com",
+  email: "harout@altunyandigital.com",
   headline: "Engineering intelligence. Building what's next.",
   roles: ["Founder.", "Engineer.", "Architect.", "Builder."],
   statement: "I architect intelligent systems and build technology companies.",
