@@ -118,6 +118,15 @@ export type OtherWork = {
 
 export const otherWork: OtherWork[] = [
   {
+    name: "ADRI",
+    category: "Client work · Live (early access)",
+    description:
+      "Attorney-supervised legal operating system: matter management with conflict checks, ethical walls and row-level security, a criminal-defense workspace (charge matrix, discovery, motions with a filing-approval gate, plea offers), a document vault with OCR and hybrid search, verified legal research over the US Code, California codes and federal regulations, drafting with attorney sign-off, contracts, eDiscovery with privilege logs and Bates productions, and a separate client portal. AI answers carry citation verification and run provenance; jurisdiction packs are proposed and not yet attorney-validated.",
+    stack: ["Next.js", "React", "TypeScript", "Fastify", "Expo", "Python", "FastAPI", "PostgreSQL + pgvector", "Azure Container Apps", "Playwright"],
+    // Public site, web app and client portal live on Azure (checked 2026-12-08); repository is private.
+    href: "https://adrilegal.com",
+  },
+  {
     name: "M Tech Autocare",
     category: "Client work · Live",
     description:

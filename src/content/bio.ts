@@ -77,6 +77,18 @@ export const experience: Job[] = [
     ],
   },
   {
+    period: "Dec 2026 – Present",
+    current: true,
+    title: "Lead Engineer, client project",
+    org: "ADRI",
+    href: "https://adrilegal.com",
+    points: [
+      "Building ADRI, an attorney-supervised legal operating system, live in early access at adrilegal.com with a web app and a separate client portal on Azure Container Apps.",
+      "Designed the security model: Argon2id auth, TOTP and passkey MFA with step-up, Entra ID SSO, row-level security, ethical walls, per-organization keys in Key Vault and a hash-chained audit log.",
+      "Built verified research and drafting: US Code, California codes and point-in-time federal regulations, hybrid vector search over OCR'd documents, citation checks on every AI answer and digest-bound attorney approval. ADRI never files or sends on its own.",
+    ],
+  },
+  {
     period: "Nov 2026 – Present",
     current: true,
     title: "Founder",
