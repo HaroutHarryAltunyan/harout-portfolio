@@ -121,9 +121,9 @@ export const otherWork: OtherWork[] = [
     name: "ADRI",
     category: "Client work · Live (early access)",
     description:
-      "Attorney-supervised legal operating system, live in early access with a public site, web app and client portal. Ask ADRI is a conversational counsel (12 modes) whose answers run through plan, research, reasoning and citation verification, with provenance on every run. Around it: matters with conflict checks and ethical walls, a criminal-defense workspace, a document vault with OCR and hybrid search, redaction, eDiscovery with privilege logs and Bates productions, contracts with AI review, corporate records, drafting with attorney sign-off, Microsoft 365 mail and calendar sync, a Google Calendar integration, and custom agents that need a second admin's approval. Jurisdiction packs are proposed and not yet attorney-validated.",
+      "Attorney-supervised legal operating system, live in early access with a public site, web app and client portal. Ask ADRI is a conversational counsel that plans each turn as a dependency graph, researches the US Code, California codes and federal regulations, and verifies every citation and quotation under a per-turn cost ceiling, with an evidence view down to the source text. Around it: a document intelligence workspace with compare and redline, versioned artifacts with attorney review and export, trust accounting with three-way reconciliation, a rule-versioned deadline engine and legal calculators, criminal defense, eDiscovery and Bates productions, contracts, corporate records, compliance and conflicts. Rules and jurisdiction packs are proposed and not yet attorney-validated.",
     stack: ["Next.js", "React", "TypeScript", "Fastify", "Expo", "Python", "FastAPI", "PostgreSQL + pgvector", "Azure Container Apps", "Azure OpenAI", "Playwright"],
-    // Public site, web app and client portal live on Azure; production at 43be3ce (checked 2026-12-08); repository is private.
+    // Public site, web app and client portal live on Azure; production at 6ca91a4 (checked 2026-12-09); repository is private.
     href: "https://adrilegal.com",
   },
   {
