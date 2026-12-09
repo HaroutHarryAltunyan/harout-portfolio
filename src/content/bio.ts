@@ -83,10 +83,10 @@ export const experience: Job[] = [
     org: "ADRI",
     href: "https://adrilegal.com",
     points: [
-      "Building ADRI, an attorney-supervised legal operating system, live in early access at adrilegal.com: public site, web app and client portal on Azure Container Apps; 176 commits and 50 database migrations so far.",
+      "Building ADRI, an attorney-supervised legal operating system, live in early access at adrilegal.com: public site, web app and client portal on Azure Container Apps; 206 commits and 49 database migrations so far.",
       "Built Ask ADRI on Counsel 2.0: each turn becomes a typed plan, runs research and reasoning, and passes per-dimension citation and quotation checks with bounded correction rounds, a per-turn cost ceiling and an evidence view down to the source offsets.",
       "Designed the security model: Argon2id auth, TOTP and passkey MFA with step-up, Entra ID SSO, row-level security, ethical walls, per-organization keys in Key Vault and a hash-chained audit log.",
-      "Shipped the practice platform: a document intelligence workspace, versioned artifacts with attorney review, double-entry trust accounting with three-way reconciliation, a rule-versioned deadline engine, legal calculators, eDiscovery and contracts. ADRI never files or sends on its own.",
+      "Shipped the practice platform: a document intelligence workspace, versioned artifacts with attorney review, double-entry trust accounting with three-way reconciliation, a rule-versioned deadline engine, legal calculators, eDiscovery, contracts and a Practice Intelligence registry of 42 practice packages with MFA-bound activation. ADRI never files or sends on its own.",
     ],
   },
   {
@@ -94,7 +94,7 @@ export const experience: Job[] = [
     current: true,
     title: "Founder",
     org: "Altunyan Digital",
-    href: "https://altunyan-digital.vercel.app",
+    href: "https://altunyandigital.com",
     points: [
       "Started a digital engineering studio that designs, builds and runs websites and software platforms for clients.",
       "Built the studio site: a React Three Fiber hero with a static fallback, case studies and a deterministic project estimator, tested against WCAG 2.2 AA.",

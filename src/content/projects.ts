@@ -121,9 +121,9 @@ export const otherWork: OtherWork[] = [
     name: "ADRI",
     category: "Client work · Live (early access)",
     description:
-      "Attorney-supervised legal operating system, live in early access with a public site, web app and client portal. Ask ADRI is a conversational counsel that plans each turn as a dependency graph, researches the US Code, California codes and federal regulations, and verifies every citation and quotation under a per-turn cost ceiling, with an evidence view down to the source text. Around it: a document intelligence workspace with compare and redline, versioned artifacts with attorney review and export, trust accounting with three-way reconciliation, a rule-versioned deadline engine and legal calculators, criminal defense, eDiscovery and Bates productions, contracts, corporate records, compliance and conflicts. Rules and jurisdiction packs are proposed and not yet attorney-validated.",
+      "Attorney-supervised legal operating system, live in early access with a public site, web app and client portal. Ask ADRI is a conversational counsel that plans each turn as a dependency graph, researches the US Code, California codes and federal regulations, and verifies every citation and quotation under a per-turn cost ceiling, with an evidence view down to the source text. Around it: a document intelligence workspace with compare and redline, versioned artifacts with attorney review and export, trust accounting with three-way reconciliation, a rule-versioned deadline engine and legal calculators, criminal defense, eDiscovery and Bates productions, contracts, corporate records, compliance and conflicts, plus a Practice Intelligence admin area for 42 practice packages with MFA-bound activation and a validation center. Rules and jurisdiction packs are proposed and not yet attorney-validated.",
     stack: ["Next.js", "React", "TypeScript", "Fastify", "Expo", "Python", "FastAPI", "PostgreSQL + pgvector", "Azure Container Apps", "Azure OpenAI", "Playwright"],
-    // Public site, web app and client portal live on Azure; production at 6ca91a4 (checked 2026-12-09); repository is private.
+    // Public site, web app and client portal live on Azure; production at 418d48d (checked 2026-12-09); repository is private.
     href: "https://adrilegal.com",
   },
   {
@@ -141,8 +141,8 @@ export const otherWork: OtherWork[] = [
     description:
       "Site for Altunyan Digital, my digital engineering studio: a React Three Fiber hero with a no-WebGL fallback, case studies of my products and client work, and a deterministic project estimator. Tested with Playwright and axe against WCAG 2.2 AA.",
     stack: ["Next.js 16", "React 19", "TypeScript", "React Three Fiber", "Three.js", "Tailwind CSS", "Playwright", "Vercel"],
-    // Live on Vercel (checked 2026-11-27); repository is private.
-    href: "https://altunyan-digital.vercel.app",
+    // Live at altunyandigital.com on Vercel (checked 2026-12-09); repository is private.
+    href: "https://altunyandigital.com",
   },
   {
     name: "Philly on the Block",

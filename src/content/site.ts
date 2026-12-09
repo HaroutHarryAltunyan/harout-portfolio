@@ -28,7 +28,7 @@ export const links = {
   philly: "https://phillyontheblock.com",
   derOhanessian: "https://derohanessianandassociates.com",
   mtech: "https://mtech-autocare.vercel.app",
-  altunyanDigital: "https://altunyan-digital.vercel.app",
+  altunyanDigital: "https://altunyandigital.com",
   adri: "https://adrilegal.com",
 };
 
