@@ -83,9 +83,10 @@ export const experience: Job[] = [
     org: "ADRI",
     href: "https://adrilegal.com",
     points: [
-      "Building ADRI, an attorney-supervised legal operating system, live in early access at adrilegal.com with a web app and a separate client portal on Azure Container Apps.",
+      "Building ADRI, an attorney-supervised legal operating system, live in early access at adrilegal.com: public site, web app and a separate client portal on Azure Container Apps, with 37 database migrations shipped in its first release.",
+      "Built Ask ADRI, a conversational counsel with 12 modes, durable multi-turn context and an AI pipeline (plan, research, reason, verify, revise) that checks every citation and quotation and records provenance; an evaluation harness gates releases in the database.",
       "Designed the security model: Argon2id auth, TOTP and passkey MFA with step-up, Entra ID SSO, row-level security, ethical walls, per-organization keys in Key Vault and a hash-chained audit log.",
-      "Built verified research and drafting: US Code, California codes and point-in-time federal regulations, hybrid vector search over OCR'd documents, citation checks on every AI answer and digest-bound attorney approval. ADRI never files or sends on its own.",
+      "Shipped the practice tools: criminal defense, OCR vault with hybrid search, redaction, eDiscovery and Bates productions, contracts with AI review, corporate records, drafting with digest-bound attorney sign-off, Microsoft 365 mail and calendar sync, a Google Calendar integration. ADRI never files or sends on its own.",
     ],
   },
   {

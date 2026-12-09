@@ -121,9 +121,9 @@ export const otherWork: OtherWork[] = [
     name: "ADRI",
     category: "Client work · Live (early access)",
     description:
-      "Attorney-supervised legal operating system: matter management with conflict checks, ethical walls and row-level security, a criminal-defense workspace (charge matrix, discovery, motions with a filing-approval gate, plea offers), a document vault with OCR and hybrid search, verified legal research over the US Code, California codes and federal regulations, drafting with attorney sign-off, contracts, eDiscovery with privilege logs and Bates productions, and a separate client portal. AI answers carry citation verification and run provenance; jurisdiction packs are proposed and not yet attorney-validated.",
-    stack: ["Next.js", "React", "TypeScript", "Fastify", "Expo", "Python", "FastAPI", "PostgreSQL + pgvector", "Azure Container Apps", "Playwright"],
-    // Public site, web app and client portal live on Azure (checked 2026-12-08); repository is private.
+      "Attorney-supervised legal operating system, live in early access with a public site, web app and client portal. Ask ADRI is a conversational counsel (12 modes) whose answers run through plan, research, reasoning and citation verification, with provenance on every run. Around it: matters with conflict checks and ethical walls, a criminal-defense workspace, a document vault with OCR and hybrid search, redaction, eDiscovery with privilege logs and Bates productions, contracts with AI review, corporate records, drafting with attorney sign-off, Microsoft 365 mail and calendar sync, a Google Calendar integration, and custom agents that need a second admin's approval. Jurisdiction packs are proposed and not yet attorney-validated.",
+    stack: ["Next.js", "React", "TypeScript", "Fastify", "Expo", "Python", "FastAPI", "PostgreSQL + pgvector", "Azure Container Apps", "Azure OpenAI", "Playwright"],
+    // Public site, web app and client portal live on Azure; production at 43be3ce (checked 2026-12-08); repository is private.
     href: "https://adrilegal.com",
   },
   {
