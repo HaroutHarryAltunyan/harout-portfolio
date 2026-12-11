@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { saecula as v } from "@/content/ventures";
 import { creative } from "@/content/expertise";
 import { ArchDiagram } from "@/components/ArchDiagram";
-import { CaseCTA, CaseHero, FeatureHead, MetricsStrip, Pipeline, PointList, Stack } from "@/components/case/parts";
+import { CaseCTA, FeatureGrid, CaseHero, FeatureHead, MetricsStrip, Pipeline, PointList, Stack } from "@/components/case/parts";
 import { AgentMap, BiomarkerDashboard, TwinExplorer, WearableEcosystem } from "@/components/case/saecula";
 import { Chips, Reveal, Section } from "@/components/ui";
 import { img } from "@/lib/asset";
@@ -115,6 +115,14 @@ export default function SaeculaPage() {
           ))}
         </ol>
         <Chips items={["Naming", "Wordmarks", "Visual system", "Color palette", "Packaging", "Campaigns"]} className="mt-10" />
+      </Section>
+
+      <Section label="More features">
+        <Reveal className="max-w-3xl">
+          <p className="eyebrow">More features</p>
+          <h2 className="display mt-5 text-[clamp(28px,4.4vw,60px)] uppercase">Everything else that&apos;s built</h2>
+        </Reveal>
+        <FeatureGrid caps={v.capabilities.filter((c) => !["biomarkers", "haios", "platform", "supplements", "telehealth", "twin", "wearables"].includes(c.id))} />
       </Section>
 
       <CaseCTA v={v} />

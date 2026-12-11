@@ -84,10 +84,10 @@ export const experience: Job[] = [
     org: "ADRI",
     href: "https://adrilegal.com",
     points: [
-      "Building ADRI, an attorney-supervised legal operating system, live in early access at adrilegal.com: public site, web app and client portal on Azure Container Apps, plus an Expo phone app live on Google Play and in App Store review; 1,500+ commits and 238 database migrations since December 8, 2026.",
+      "Building ADRI, an attorney-supervised legal operating system, live in early access at adrilegal.com: public site, web app and client portal on Azure Container Apps, plus an Expo phone app live on Google Play and in App Store review; 1,600+ commits and 257 database migrations since December 8, 2026.",
       "Built Ask ADRI on Counsel 2.0: each turn becomes a typed plan, researches statutes, regulations and case law, and passes per-dimension citation and quotation checks with bounded correction rounds, a per-turn cost ceiling, an evidence view down to the source offsets and a strict model routing policy recorded by the firm's admin.",
       "Designed the security model: Argon2id auth, TOTP and passkey MFA with step-up, Entra ID SSO, forced row-level security, ethical walls, per-organization keys in Key Vault, a hash-chained audit log, an adversarial test suite, restore drills and release gates.",
-      "Shipped 138 modules (114 available, 24 partial), with mobile parity: document intelligence, versioned artifacts with attorney review, double-entry trust accounting with three-way reconciliation, LEDES billing, a rule-versioned deadline engine, legal calculators, litigation and eDiscovery, contracts, cap tables, Microsoft 365 email, transcription, Stripe subscriptions and 42 practice packages. ADRI never files or sends on its own.",
+      "Shipped 142 modules (116 available, 26 partial), with mobile parity: document intelligence, versioned artifacts with attorney review, double-entry trust accounting with three-way reconciliation, LEDES billing, a rule-versioned deadline engine, legal calculators, litigation and eDiscovery, contracts, cap tables, Microsoft 365 email, transcription, Stripe subscriptions and 42 practice packages. ADRI never files or sends on its own.",
     ],
   },
   {

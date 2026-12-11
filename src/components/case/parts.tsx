@@ -117,6 +117,18 @@ export function PointList({ items }: { items: string[] }) {
   return <Chips items={items} className="mt-8" />;
 }
 
+/** Order of the case pages; "Next" links walk through it. */
+const CASE_ORDER = [
+  { slug: "saecula", name: "SAECULA" },
+  { slug: "hyelynk", name: "HyeLynk" },
+  { slug: "adri", name: "ADRI" },
+  { slug: "fiscalis", name: "FISCALIS" },
+  { slug: "hedge-fund", name: "Altunyan AI Hedge Fund" },
+  { slug: "m-tech-autocare", name: "M Tech Autocare" },
+  { slug: "oxylus", name: "OXYLUS" },
+];
+const nextCase = (slug: string) => CASE_ORDER[(CASE_ORDER.findIndex((c) => c.slug === slug) + 1) % CASE_ORDER.length];
+
 export function CaseCTA({ v }: { v: Venture }) {
   return (
     <section className="gutter py-28 md:py-40" aria-label={`Explore ${v.name}`}>
@@ -127,8 +139,8 @@ export function CaseCTA({ v }: { v: Venture }) {
           <a href={v.site.href} target="_blank" rel="noopener noreferrer" className="rounded-full bg-white px-7 py-4 font-mono text-[12px] tracking-[0.16em] text-obsidian uppercase">
             Visit {v.site.label} ↗
           </a>
-          <Link href={v.slug === "saecula" ? "/work/hyelynk/" : "/work/saecula/"} className="rounded-full border border-white/25 px-7 py-4 font-mono text-[12px] tracking-[0.16em] uppercase hover:border-white">
-            Next: {v.slug === "saecula" ? "HyeLynk" : "SAECULA"} →
+          <Link href={`/work/${nextCase(v.slug).slug}/`} className="rounded-full border border-white/25 px-7 py-4 font-mono text-[12px] tracking-[0.16em] uppercase hover:border-white">
+            Next: {nextCase(v.slug).name} →
           </Link>
         </div>
       </div>
@@ -142,5 +154,24 @@ export function Stack({ items }: { items: string[] }) {
       <p className="eyebrow">Stack</p>
       <Chips items={items} className="mt-4" />
     </Reveal>
+  );
+}
+
+/** Every capability as a card with its status. */
+export function FeatureGrid({ caps }: { caps: Capability[] }) {
+  return (
+    <ul className="mt-14 grid gap-5 md:grid-cols-2">
+      {caps.map((c, i) => (
+        <Reveal as="li" key={c.id} delay={(i % 2) * 0.05} className="rounded-[24px] border border-line p-6 md:p-8">
+          <div className="flex flex-wrap items-center gap-3">
+            <span className="font-mono text-[11px] tracking-[0.2em] text-cyan uppercase">{String(i + 1).padStart(2, "0")}</span>
+            <StatusBadge status={c.status} />
+          </div>
+          <h3 className="mt-4 font-display text-xl md:text-2xl">{c.title}</h3>
+          <p className="mt-3 leading-relaxed text-silver">{c.summary}</p>
+          {c.points && <Chips items={c.points} className="mt-5" />}
+        </Reveal>
+      ))}
+    </ul>
   );
 }

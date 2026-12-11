@@ -39,6 +39,7 @@ export default function ProjectsPage() {
             <p className="mt-3 max-w-2xl text-silver">{w.description}</p>
             <Chips items={w.stack} className="mt-5" />
             <div className="mt-6 flex flex-wrap gap-3">
+              {w.caseSlug && <Link href={`/work/${w.caseSlug}/`} className="rounded-full bg-white px-5 py-3 font-mono text-[11px] tracking-[0.16em] text-obsidian uppercase">Case study →</Link>}
               {w.href && <a href={w.href} target="_blank" rel="noopener noreferrer" className="rounded-full border border-white/25 px-5 py-3 font-mono text-[11px] tracking-[0.16em] uppercase hover:border-white">Live site ↗</a>}
               {w.repo ? <a href={w.repo} target="_blank" rel="noopener noreferrer" className="rounded-full border border-white/25 px-5 py-3 font-mono text-[11px] tracking-[0.16em] uppercase hover:border-white">Source ↗</a> : <span className="rounded-full border border-line px-5 py-3 font-mono text-[11px] tracking-[0.16em] text-silver uppercase">Private repo</span>}
             </div>

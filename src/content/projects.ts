@@ -114,20 +114,24 @@ export type OtherWork = {
   stack: string[];
   href?: string;
   repo?: string;
+  /** Slug of this project's case page under /work. */
+  caseSlug?: string;
 };
 
 export const otherWork: OtherWork[] = [
   {
     name: "ADRI",
+    caseSlug: "adri",
     category: "Client work · Live (early access)",
     description:
-      "Attorney-supervised legal operating system, live in early access with a public site, web app, client portal and an Android app on Google Play (iOS in App Store review). Ask ADRI is a conversational counsel that plans each turn as a dependency graph, researches statutes, regulations and case law (US Code, California codes, eCFR, GovInfo, CourtListener), and verifies every citation and quotation under a per-turn cost ceiling, with an evidence view down to the source text and a strict, admin-recorded model routing policy. Around it, 138 modules (114 available, 24 partial): document intelligence with compare and redline, versioned artifacts with attorney review and export, trust accounting with three-way reconciliation, LEDES billing and finance, a rule-versioned deadline engine and legal calculators, criminal defense, litigation, eDiscovery and Bates productions, contracts, corporate records and cap tables, compliance and conflicts, Microsoft 365 email, transcription, Stripe subscriptions and 42 practice packages with MFA-bound activation. The phone app matches the web module for module. Rules and jurisdiction packs are proposed and not yet attorney-validated.",
+      "Attorney-supervised legal operating system, live in early access with a public site, web app, client portal and an Android app on Google Play (iOS in App Store review). Ask ADRI is a conversational counsel that plans each turn as a dependency graph, researches statutes, regulations and case law (US Code, California codes, eCFR, GovInfo, CourtListener), and verifies every citation and quotation under a per-turn cost ceiling, with an evidence view down to the source text and a strict, admin-recorded model routing policy. Around it, 142 modules (116 available, 26 partial): document intelligence with compare and redline, versioned artifacts with attorney review and export, trust accounting with three-way reconciliation, LEDES billing and finance, a rule-versioned deadline engine and legal calculators, criminal defense, litigation, eDiscovery and Bates productions, contracts, corporate records and cap tables, compliance and conflicts, Microsoft 365 email, transcription, Stripe subscriptions and 42 practice packages with MFA-bound activation. The phone app matches the web module for module. Rules and jurisdiction packs are proposed and not yet attorney-validated.",
     stack: ["Next.js", "React", "TypeScript", "Fastify", "Expo", "Python", "FastAPI", "PostgreSQL + pgvector", "Azure Container Apps", "Azure OpenAI", "Stripe", "OpenTelemetry", "Playwright"],
-    // Public site, web app and client portal live on Azure; Android live on Google Play, iOS 1.0.4 waiting for review; main has 1,553 commits and 238 migrations; web navigation registry lists 114 available + 24 partial modules (checked 2026-12-11); Stripe live mode had no customers on 2026-12-10; repository is private.
+    // Public site, web app and client portal live on Azure; Android live on Google Play, iOS 1.0.4 waiting for review; main has 1,625 commits and 257 migrations; web navigation registry lists 116 available + 26 partial modules (checked 2026-12-11); Stripe live mode had no customers on 2026-12-10; repository is private.
     href: "https://adrilegal.com",
   },
   {
     name: "FISCALIS",
+    caseSlug: "fiscalis",
     category: "Client work · Health Aevum AI Inc. · Site live, platform in development",
     description:
       "AI accounting, CPA and CFO platform for firms and businesses. The public site is live; the platform is in development: a versioned financial event contract, a multi-tenant API with API keys and row-level security, idempotent event ingestion, approvals before anything posts, a ledger that can run natively or alongside an external one, QuickBooks Online and Stripe connectors, financial statements, and TypeScript and Python SDKs. Each capability carries its own status, and anything not yet verified is shown as unavailable.",
@@ -137,6 +141,7 @@ export const otherWork: OtherWork[] = [
   },
   {
     name: "M Tech Autocare",
+    caseSlug: "m-tech-autocare",
     category: "Client work · Live",
     description:
       "Website and shop platform for an independent BMW specialist in Burbank: online booking, staff accounts with MFA and role-based access, repair orders and a live workshop board, digital inspections, versioned estimates with customer approval links, invoices, parts inventory, warranty and a customer My Garage portal. Online payments, email and SMS are built but stay off until the shop connects its own accounts.",
@@ -173,6 +178,7 @@ export const otherWork: OtherWork[] = [
   },
   {
     name: "OXYLUS",
+    caseSlug: "oxylus",
     category: "OXYLUS Technologies Inc. · CEO/CTO · In development",
     description:
       "Soil-water digital twin for a grapevine pilot in Armenia's Ararat Valley: a Python science engine and FastAPI twin service, a React web research console and an Expo mobile companion. Research only, not validated, synthetic demo data; every model output shows its computed evidence level.",

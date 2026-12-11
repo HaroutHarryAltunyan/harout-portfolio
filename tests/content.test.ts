@@ -21,8 +21,23 @@ describe("content accuracy guards", () => {
     for (const v of ventures) for (const c of v.capabilities) expect(["verified", "in-development", "planned", "archived"]).toContain(c.status);
   });
 
-  it("wearables stay planned until an integration exists in code", () => {
-    expect(saecula.capabilities.find((c) => c.id === "wearables")?.status).toBe("planned");
+  it("wearables are not shown as verified while provider access depends on credentials", () => {
+    // Apple Health, Health Connect and cloud providers exist in code (2026-12-11); each provider turns on only with its credentials.
+    expect(saecula.capabilities.find((c) => c.id === "wearables")?.status).toBe("in-development");
+  });
+
+  it("SAECULA never claims HIPAA compliance", () => {
+    for (const c of saecula.capabilities) expect(`${c.title} ${c.summary}`).not.toMatch(/HIPAA[- ]compliant|HIPAA compliance/i);
+  });
+
+  it("case pages carry real screenshots and a status note", async () => {
+    const { cases } = await import("@/content/cases");
+    for (const v of [...cases, hedgeFund]) {
+      expect(v.shots, v.name).toBeDefined();
+      expect(existsSync(`public/img/${v.shots!.desktop}`), v.shots!.desktop).toBe(true);
+      if (v.shots!.mobile) expect(existsSync(`public/img/${v.shots!.mobile}`), v.shots!.mobile).toBe(true);
+      expect(v.statusNote.length).toBeGreaterThan(20);
+    }
   });
 
   it("HYE is described without price claims and with its limits", () => {

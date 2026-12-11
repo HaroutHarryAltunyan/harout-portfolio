@@ -37,7 +37,7 @@ export type ArchNode = { id: string; label: string; group: string; status?: Stat
 export type ArchEdge = [from: string, to: string];
 
 export type Venture = {
-  slug: "saecula" | "hyelynk" | "hedge-fund";
+  slug: "saecula" | "hyelynk" | "hedge-fund" | "adri" | "fiscalis" | "m-tech-autocare" | "oxylus";
   name: string;
   pronunciation?: string;
   category: string;
@@ -52,6 +52,8 @@ export type Venture = {
   stack: string[];
   architecture: { nodes: ArchNode[]; edges: ArchEdge[]; groups: string[] };
   statusNote: string;
+  /** Real screenshots of the live product, under public/img/shots. */
+  shots?: { desktop: string; mobile?: string; alt: string };
 };
 
 export type ArchiveProject = {

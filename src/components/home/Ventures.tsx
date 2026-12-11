@@ -124,6 +124,9 @@ export function Ventures() {
               </dl>
               <p className="mt-6 max-w-xl text-sm text-silver">{hedgeFund.statusNote}</p>
               <div className="mt-10 flex flex-wrap gap-3">
+                <Link href="/work/hedge-fund/" className="inline-flex items-center gap-2 rounded-full border border-white/25 px-6 py-3.5 font-mono text-[12px] tracking-[0.16em] uppercase hover:border-white">
+                  Case study →
+                </Link>
                 <a href={hedgeFund.site.href} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-full bg-white px-6 py-3.5 font-mono text-[12px] tracking-[0.16em] text-obsidian uppercase">
                   Visit {hedgeFund.site.label} <ArrowUpRight size={16} />
                 </a>
@@ -175,6 +178,7 @@ export function Ventures() {
               <Chips items={w.stack} className="mt-5" />
             </div>
             <div className="flex flex-wrap gap-3">
+              {w.caseSlug && <Link href={`/work/${w.caseSlug}/`} className="rounded-full bg-white px-5 py-3 font-mono text-[11px] tracking-[0.16em] text-obsidian uppercase">Case study →</Link>}
               {w.href && <a href={w.href} target="_blank" rel="noopener noreferrer" className="rounded-full border border-white/25 px-5 py-3 font-mono text-[11px] tracking-[0.16em] uppercase hover:border-white">Live site ↗</a>}
               {w.repo ? <a href={w.repo} target="_blank" rel="noopener noreferrer" className="rounded-full border border-white/25 px-5 py-3 font-mono text-[11px] tracking-[0.16em] uppercase hover:border-white">Source ↗</a> : <span className="rounded-full border border-line px-5 py-3 font-mono text-[11px] tracking-[0.16em] text-silver uppercase">Private repo</span>}
             </div>
