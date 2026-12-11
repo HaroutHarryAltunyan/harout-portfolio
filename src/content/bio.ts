@@ -83,10 +83,10 @@ export const experience: Job[] = [
     org: "ADRI",
     href: "https://adrilegal.com",
     points: [
-      "Building ADRI, an attorney-supervised legal operating system, live in early access at adrilegal.com: public site, web app and client portal on Azure Container Apps; 206 commits and 49 database migrations so far.",
-      "Built Ask ADRI on Counsel 2.0: each turn becomes a typed plan, runs research and reasoning, and passes per-dimension citation and quotation checks with bounded correction rounds, a per-turn cost ceiling and an evidence view down to the source offsets.",
-      "Designed the security model: Argon2id auth, TOTP and passkey MFA with step-up, Entra ID SSO, row-level security, ethical walls, per-organization keys in Key Vault and a hash-chained audit log.",
-      "Shipped the practice platform: a document intelligence workspace, versioned artifacts with attorney review, double-entry trust accounting with three-way reconciliation, a rule-versioned deadline engine, legal calculators, eDiscovery, contracts and a Practice Intelligence registry of 42 practice packages with MFA-bound activation. ADRI never files or sends on its own.",
+      "Building ADRI, an attorney-supervised legal operating system, live in early access at adrilegal.com: public site, web app and client portal on Azure Container Apps, plus an Expo phone app live on Google Play and in App Store review; 1,460 commits and 215 database migrations in its first three days.",
+      "Built Ask ADRI on Counsel 2.0: each turn becomes a typed plan, researches statutes, regulations and case law, and passes per-dimension citation and quotation checks with bounded correction rounds, a per-turn cost ceiling, an evidence view down to the source offsets and a strict model routing policy recorded by the firm's admin.",
+      "Designed the security model: Argon2id auth, TOTP and passkey MFA with step-up, Entra ID SSO, forced row-level security, ethical walls, per-organization keys in Key Vault, a hash-chained audit log, an adversarial test suite, restore drills and release gates.",
+      "Shipped 135 modules (114 available, 21 partial), with mobile parity: document intelligence, versioned artifacts with attorney review, double-entry trust accounting with three-way reconciliation, LEDES billing, a rule-versioned deadline engine, legal calculators, litigation and eDiscovery, contracts, cap tables, Microsoft 365 email, transcription, Stripe subscriptions and 42 practice packages. ADRI never files or sends on its own.",
     ],
   },
   {
