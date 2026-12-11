@@ -20,10 +20,10 @@ export const saecula: Venture = {
     "I own product architecture, software engineering, AI systems, infrastructure and technical strategy across every client app and the backend.",
   metrics: [
     {
-      value: "4,600+",
+      value: "4,700+",
       label: "commits I authored since Aug 2025",
-      source: "git log of the SAECULA monorepo: 4,618 commits by Haroutyun Altunyan, first on 2025-08-26",
-      checked: CHECKED,
+      source: "git log of the SAECULA monorepo main branch: 4,776 commits by Haroutyun Altunyan, first on 2025-08-26",
+      checked: "2026-12-11",
     },
     {
       value: "4",
@@ -165,7 +165,7 @@ export const saecula: Venture = {
     ],
   },
   statusNote:
-    "Pre-launch. The web app is in restricted preview and mobile is heading into internal beta. Health Aevum AI Inc. is the legal entity; SAECULA is the operating brand.",
+    "The iOS app has been live on the App Store since December 8, 2026. The web app is in restricted preview and Android is still to come. Health Aevum AI Inc. is the legal entity; SAECULA is the operating brand.",
 };
 
 export const hyelynk: Venture = {
@@ -184,16 +184,16 @@ export const hyelynk: Venture = {
     "I own the product vision, architecture, engineering across web, mobile and backend, the recommendation and moderation systems, the Azure infrastructure and every release.",
   metrics: [
     {
-      value: "2,300+",
+      value: "3,000+",
       label: "commits on main since Jul 2025",
-      source: "git log of the HyeLynk repo main branch: 2,323 commits, all by Haroutyun Altunyan, first on 2025-07-21",
-      checked: "2026-11-27",
+      source: "git log of the HyeLynk repo main branch: 3,084 of 3,085 commits by Haroutyun Altunyan (one Dependabot), first on 2025-07-21",
+      checked: "2026-12-11",
     },
     {
-      value: "610",
+      value: "860+",
       label: "merged pull requests",
-      source: "GitHub pull requests in the HyeLynk repo with state merged",
-      checked: "2026-11-27",
+      source: "GitHub pull requests in the HyeLynk repo with state merged: 862",
+      checked: "2026-12-11",
     },
     {
       value: "3",
@@ -249,6 +249,14 @@ export const hyelynk: Venture = {
       status: "verified",
       summary: "A Marketplace and shop where members buy and sell, with Stripe checkout on the web and App Store billing for plans on iOS, plus self-serve ads for businesses.",
       points: ["Marketplace", "Shop", "Business pages", "Self-serve ads"],
+    },
+    {
+      id: "finance",
+      title: "Finance back office",
+      status: "verified",
+      summary:
+        "An in-house general ledger is the system of record. On top of it: 1099-NEC filing support with encrypted W-9 tax IDs, sales tax worksheets reconciled to remittances, budgets, and a one-way QuickBooks Online sync that posts one summary journal entry per day.",
+      points: ["General ledger", "1099-NEC", "Sales tax", "Budgets", "QuickBooks Online"],
     },
     {
       id: "groups",

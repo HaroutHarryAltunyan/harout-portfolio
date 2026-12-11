@@ -60,6 +60,7 @@ export const experience: Job[] = [
       "Lead architecture across patient web, admin web, iOS and Android, a FastAPI backend, a Fastify API layer and 17 shared packages.",
       "Designed a traceable recommendation engine linking assessment answers to signals, ingredients, domains and supplement packs.",
       "Moved production infrastructure to Azure with Bicep, ADRs, machine-enforced architecture rules and a launch scorecard.",
+      "Shipped the iOS app to the App Store in December 2026.",
       "Led the rebrands from Healix to AEVUM Health to SAECULA.",
     ],
   },
@@ -83,10 +84,22 @@ export const experience: Job[] = [
     org: "ADRI",
     href: "https://adrilegal.com",
     points: [
-      "Building ADRI, an attorney-supervised legal operating system, live in early access at adrilegal.com: public site, web app and client portal on Azure Container Apps, plus an Expo phone app live on Google Play and in App Store review; 1,400+ commits and 215 database migrations since December 8, 2026.",
+      "Building ADRI, an attorney-supervised legal operating system, live in early access at adrilegal.com: public site, web app and client portal on Azure Container Apps, plus an Expo phone app live on Google Play and in App Store review; 1,500+ commits and 238 database migrations since December 8, 2026.",
       "Built Ask ADRI on Counsel 2.0: each turn becomes a typed plan, researches statutes, regulations and case law, and passes per-dimension citation and quotation checks with bounded correction rounds, a per-turn cost ceiling, an evidence view down to the source offsets and a strict model routing policy recorded by the firm's admin.",
       "Designed the security model: Argon2id auth, TOTP and passkey MFA with step-up, Entra ID SSO, forced row-level security, ethical walls, per-organization keys in Key Vault, a hash-chained audit log, an adversarial test suite, restore drills and release gates.",
-      "Shipped 135 modules (114 available, 21 partial), with mobile parity: document intelligence, versioned artifacts with attorney review, double-entry trust accounting with three-way reconciliation, LEDES billing, a rule-versioned deadline engine, legal calculators, litigation and eDiscovery, contracts, cap tables, Microsoft 365 email, transcription, Stripe subscriptions and 42 practice packages. ADRI never files or sends on its own.",
+      "Shipped 138 modules (114 available, 24 partial), with mobile parity: document intelligence, versioned artifacts with attorney review, double-entry trust accounting with three-way reconciliation, LEDES billing, a rule-versioned deadline engine, legal calculators, litigation and eDiscovery, contracts, cap tables, Microsoft 365 email, transcription, Stripe subscriptions and 42 practice packages. ADRI never files or sends on its own.",
+    ],
+  },
+  {
+    period: "Dec 2026 – Present",
+    current: true,
+    title: "Lead Engineer, client project",
+    org: "FISCALIS (Health Aevum AI Inc.)",
+    href: "https://fiscalisfinance.com",
+    points: [
+      "Building FISCALIS, an AI accounting, CPA and CFO platform; the public site is live at fiscalisfinance.com and the platform is in development.",
+      "Designed a versioned financial event contract and a multi-tenant Fastify API with API keys, row-level security, idempotent ingestion, approvals before posting and financial statements.",
+      "Built a ledger that runs natively or alongside an external one, QuickBooks Online and Stripe connectors, and TypeScript and Python SDKs.",
     ],
   },
   {
@@ -154,8 +167,9 @@ export const experience: Job[] = [
     href: "https://www.hyelynk.ai",
     points: [
       "Built and launched a social and community commerce platform for the Armenian diaspora, live as an invite-only beta at www.hyelynk.ai.",
-      "Fastify 5 API, Next.js 15 web and an Expo app for iOS and Android, on Azure Container Apps with Bicep; 2,300+ commits and 610 merged pull requests.",
+      "Fastify 5 API, Next.js 15 web and an Expo app for iOS and Android, on Azure Container Apps with Bicep; 3,000+ commits and 860+ merged pull requests.",
       "Shipped encrypted messaging, calls and live streams on LiveKit, AI feed ranking and moderation, and HYE on Hedera mainnet with Ledger and Citadel hardware signing.",
+      "Built a finance back office on an in-house general ledger: 1099-NEC support with encrypted tax IDs, sales tax worksheets, budgets and a daily one-way QuickBooks Online sync.",
     ],
   },
   {
@@ -223,7 +237,7 @@ export const philosophy = [
 export const focus = [
   {
     title: "Advancing AI health intelligence",
-    body: "Continuing to build SAECULA's AI-driven health technology toward a staged public launch.",
+    body: "Growing SAECULA after its App Store launch and bringing the web and Android apps to general availability.",
     accent: "cyan",
   },
   {
