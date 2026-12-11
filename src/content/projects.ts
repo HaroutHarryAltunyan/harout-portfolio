@@ -140,6 +140,14 @@ export const otherWork: OtherWork[] = [
     href: "https://fiscalisfinance.com",
   },
   {
+    name: "CartNova Direct",
+    category: "My product · Health Aevum AI Inc. · In development",
+    description:
+      "Online retailer with its own supplier and fulfillment control plane: a catalog that keeps products separate from supplier offers, server-side checkout with Stripe in test mode, payment, order and purchase-order state machines, a fulfillment engine that places supplier orders, reconciles them and syncs tracking, and a CJdropshipping adapter. Not yet launched.",
+    stack: ["TypeScript", "Fastify 5", "Next.js 16", "PostgreSQL", "Drizzle ORM", "BullMQ", "Stripe"],
+    // Local pnpm monorepo started 2026-12-11 (~/Desktop/altunyan-commerce); not deployed, cartnovadirect.com not live, no public repository: labelled, not linked.
+  },
+  {
     name: "M Tech Autocare",
     caseSlug: "m-tech-autocare",
     category: "Client work · Live",

@@ -103,6 +103,17 @@ export const experience: Job[] = [
     ],
   },
   {
+    // Role and entity confirmed by the user 2026-12-11; repo started 2026-12-11, not deployed.
+    period: "Dec 2026 – Present",
+    current: true,
+    title: "Founder",
+    org: "CartNova Direct (Health Aevum AI Inc.)",
+    points: [
+      "Building CartNova Direct, an online retailer with its own supplier and fulfillment control plane; in development, not yet launched.",
+      "Built a TypeScript monorepo with a Fastify API, a Next.js storefront and a BullMQ worker over PostgreSQL: server-side checkout with Stripe in test mode and verified webhooks, state machines for payment, order and purchase orders, and a fulfillment engine with a CJdropshipping adapter.",
+    ],
+  },
+  {
     period: "Nov 2026 – Present",
     current: true,
     title: "Founder",
