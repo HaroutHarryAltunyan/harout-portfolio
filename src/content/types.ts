@@ -37,7 +37,7 @@ export type ArchNode = { id: string; label: string; group: string; status?: Stat
 export type ArchEdge = [from: string, to: string];
 
 export type Venture = {
-  slug: "saecula" | "hyelynk" | "hedge-fund" | "adri" | "fiscalis" | "m-tech-autocare" | "oxylus";
+  slug: "saecula" | "hyelynk" | "hedge-fund" | "adri" | "fiscalis" | "cartnova" | "m-tech-autocare" | "oxylus";
   name: string;
   pronunciation?: string;
   category: string;

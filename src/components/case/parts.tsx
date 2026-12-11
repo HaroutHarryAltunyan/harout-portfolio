@@ -123,6 +123,7 @@ const CASE_ORDER = [
   { slug: "hyelynk", name: "HyeLynk" },
   { slug: "adri", name: "ADRI" },
   { slug: "fiscalis", name: "FISCALIS" },
+  { slug: "cartnova", name: "CartNova Direct" },
   { slug: "hedge-fund", name: "Altunyan AI Hedge Fund" },
   { slug: "m-tech-autocare", name: "M Tech Autocare" },
   { slug: "oxylus", name: "OXYLUS" },

@@ -20,6 +20,7 @@ const cols = [
       { label: "HyeLynk case study", href: "/work/hyelynk/" },
       { label: "ADRI case study", href: "/work/adri/" },
       { label: "FISCALIS case study", href: "/work/fiscalis/" },
+      { label: "CartNova Direct case study", href: "/work/cartnova/" },
       { label: "Hedge fund case study", href: "/work/hedge-fund/" },
       { label: "M Tech Autocare case study", href: "/work/m-tech-autocare/" },
       { label: "OXYLUS case study", href: "/work/oxylus/" },

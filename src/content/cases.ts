@@ -294,6 +294,117 @@ export const fiscalis: Venture = {
     "Site live; platform in development and not generally available. Nothing is released to customers yet and no tax computation is offered. Repository is private.",
 };
 
+// CartNova Direct: own venture (Founder, Health Aevum AI Inc.), confirmed by the user 2026-12-11.
+// Facts from ~/Desktop/altunyan-commerce (4 commits on 2026-12-11); store not deployed. cartnovadirect.com registered
+// 2026-12-11 at GoDaddy and shows a launching-soon page. Screens are captures of the local development build.
+export const cartnova: Venture = {
+  slug: "cartnova",
+  name: "CartNova Direct",
+  category: "Online retail & fulfillment platform · My product",
+  role: "Founder",
+  period: "Dec 2026 – Present",
+  tagline: "A retailer that runs its own supply chain.",
+  site: { label: "cartnovadirect.com", href: "https://cartnovadirect.com" },
+  shots: { desktop: "shots/cartnova-d.webp", mobile: "shots/cartnova-m.webp", alt: "CartNova storefront home page from the development build, on desktop and phone" },
+  overview: [
+    "CartNova Direct is an online store for practical home, office and travel goods, for Health Aevum AI Inc. Customers buy from CartNova; independent suppliers and integrated dropshippers ship the orders.",
+    "The software that decides who fulfils each order, at what cost and margin, is CartNova's own: products are kept separate from supplier offers, prices never fall below a margin floor, and every order and supplier purchase order moves through its own state machine.",
+  ],
+  responsibilities:
+    "I lead the product and designed and built the storefront, admin console, API, worker, pricing, fulfillment engine and supplier integrations.",
+  metrics: [
+    { value: "4", label: "apps: storefront, admin console, API, worker", source: "apps/ in the CartNova repo", checked: CHECKED },
+    { value: "16", label: "shared packages", source: "packages/ in the CartNova repo", checked: CHECKED },
+    { value: "54", label: "database tables", source: "Drizzle schema in packages/database", checked: CHECKED },
+  ],
+  capabilities: [
+    {
+      id: "storefront",
+      title: "Storefront",
+      status: "in-development",
+      summary: "Catalog, search, product pages, cart, checkout, order confirmation, order tracking, accounts, support and policy pages. Runs in development with simulated products, stock and payments.",
+      points: ["Catalog and search", "Cart and checkout", "Order tracking", "Accounts"],
+    },
+    {
+      id: "checkout",
+      title: "Server-side checkout",
+      status: "in-development",
+      summary: "Prices, stock and totals are revalidated on the server; Stripe payments are confirmed only by verified webhooks, and live keys are refused outside production.",
+      points: ["Stripe", "Verified webhooks", "No stored card data"],
+    },
+    {
+      id: "orders",
+      title: "Order state machines",
+      status: "in-development",
+      summary: "Separate state machines for payments, orders and supplier purchase orders, with every transition recorded and a transactional outbox for events.",
+      points: ["Payment states", "Order states", "Purchase orders", "Outbox"],
+    },
+    {
+      id: "fulfillment",
+      title: "Fulfillment engine",
+      status: "in-development",
+      summary: "Validates orders, places supplier orders, pays and reconciles them and syncs tracking on a queue worker, within spend limits.",
+      points: ["Supplier orders", "Reconciliation", "Tracking sync", "Spend limits"],
+    },
+    {
+      id: "cj",
+      title: "CJdropshipping adapter",
+      status: "in-development",
+      summary: "Catalog, categories, orders, cancellation, webhooks and product subscriptions behind a common supplier SDK, tested end to end against a simulated CJ server before any live calls.",
+      points: ["Supplier SDK", "Webhooks", "Simulated sandbox"],
+    },
+    {
+      id: "pricing",
+      title: "Pricing engine",
+      status: "in-development",
+      summary: "Integer-cent prices rounded up so the target margin is never missed by rounding, with a minimum margin below which no price is auto-approved.",
+      points: ["Integer cents", "Margin floor", "Target margin"],
+    },
+    {
+      id: "admin",
+      title: "Admin console",
+      status: "in-development",
+      summary: "Catalog, suppliers, orders, returns, customers, support, finance, promotions, approvals, audit, alerts and background jobs.",
+      points: ["Operations", "Finance", "Approvals", "Audit"],
+    },
+    {
+      id: "site",
+      title: "cartnovadirect.com",
+      status: "in-development",
+      summary: "The domain is registered and shows a launching-soon page; the store itself is not deployed yet.",
+    },
+    {
+      id: "planned",
+      title: "Supplier and warehouse portals, more providers, AI agents",
+      status: "planned",
+      summary: "Supplier self-service, warehouse tools for owned stock, Printful and other providers, and AI recommendations behind human approval are planned and not built.",
+    },
+  ],
+  stack: ["TypeScript", "Fastify 5", "Next.js 16", "React 19", "PostgreSQL", "Drizzle ORM", "BullMQ", "Stripe"],
+  architecture: {
+    groups: ["Surfaces", "API", "Fulfillment", "Data"],
+    nodes: [
+      { id: "store", label: "Next.js storefront", group: "Surfaces", status: "in-development" },
+      { id: "admin", label: "Admin console", group: "Surfaces", status: "in-development" },
+      { id: "api", label: "Fastify API", group: "API", status: "in-development" },
+      { id: "stripe", label: "Stripe", group: "API" },
+      { id: "worker", label: "BullMQ worker", group: "Fulfillment", status: "in-development" },
+      { id: "cj", label: "Supplier SDK · CJ", group: "Fulfillment", status: "in-development" },
+      { id: "pg", label: "PostgreSQL · outbox", group: "Data" },
+    ],
+    edges: [
+      ["store", "api"],
+      ["admin", "api"],
+      ["stripe", "api"],
+      ["api", "pg"],
+      ["pg", "worker"],
+      ["worker", "cj"],
+    ],
+  },
+  statusNote:
+    "In development and not launched: cartnovadirect.com shows a launching-soon page, there are no real orders or live payments, and the repository is private.",
+};
+
 export const mtech: Venture = {
   slug: "m-tech-autocare",
   name: "M Tech Autocare",
@@ -395,4 +506,4 @@ export const oxylus: Venture = {
   statusNote: "Research only, on synthetic data. Not validated, no field data yet, and no actuation. Repository is private.",
 };
 
-export const cases = [adri, fiscalis, mtech, oxylus];
+export const cases = [adri, fiscalis, cartnova, mtech, oxylus];
