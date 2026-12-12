@@ -142,11 +142,11 @@ export const otherWork: OtherWork[] = [
   {
     name: "CartNova Direct",
     caseSlug: "cartnova",
-    category: "My product · Health Aevum AI Inc. · In development",
+    category: "My product · Health Aevum AI Inc. · Live (checkout not open yet)",
     description:
-      "Online retailer with its own supplier and fulfillment control plane: a catalog that keeps products separate from supplier offers, server-side checkout with Stripe in test mode, payment, order and purchase-order state machines, a fulfillment engine that places supplier orders, reconciles them and syncs tracking, and a CJdropshipping adapter. Launching at cartnovadirect.com; not yet open.",
+      "Online retailer with its own supplier and fulfillment control plane: a catalog that keeps products separate from supplier offers, server-side checkout with Stripe in test mode, payment, order and purchase-order state machines, a fulfillment engine that places supplier orders, reconciles them and syncs tracking, and a CJdropshipping adapter. The storefront is live on Azure; checkout opens once live payment and supplier keys are connected.",
     stack: ["TypeScript", "Fastify 5", "Next.js 16", "PostgreSQL", "Drizzle ORM", "BullMQ", "Stripe"],
-    // Local pnpm monorepo started 2026-12-11 (~/Desktop/altunyan-commerce); store not deployed. cartnovadirect.com registered 2026-12-11, launching-soon page. Repository private.
+    // Storefront + API live at cartnovadirect.com (Azure Container Apps + Neon) since 2026-12-11; checkout off, no products yet. Repository private.
     href: "https://cartnovadirect.com",
   },
   {

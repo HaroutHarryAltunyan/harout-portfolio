@@ -110,7 +110,7 @@ export const experience: Job[] = [
     org: "CartNova Direct (Health Aevum AI Inc.)",
     href: "https://cartnovadirect.com",
     points: [
-      "Building CartNova Direct, an online retailer with its own supplier and fulfillment control plane; in development, launching at cartnovadirect.com.",
+      "Building CartNova Direct, an online retailer with its own supplier and fulfillment control plane; the storefront is live at cartnovadirect.com on Azure Container Apps, with checkout opening once live payment and supplier keys are connected.",
       "Built a TypeScript monorepo with a Fastify API, a Next.js storefront and a BullMQ worker over PostgreSQL: server-side checkout with Stripe in test mode and verified webhooks, state machines for payment, order and purchase orders, and a fulfillment engine with a CJdropshipping adapter.",
     ],
   },

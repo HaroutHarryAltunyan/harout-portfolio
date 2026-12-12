@@ -295,8 +295,8 @@ export const fiscalis: Venture = {
 };
 
 // CartNova Direct: own venture (Founder, Health Aevum AI Inc.), confirmed by the user 2026-12-11.
-// Facts from ~/Desktop/altunyan-commerce (4 commits on 2026-12-11); store not deployed. cartnovadirect.com registered
-// 2026-12-11 at GoDaddy and shows a launching-soon page. Screens are captures of the local development build.
+// Facts from ~/Desktop/altunyan-commerce (6 commits on 2026-12-11). Storefront + API live at cartnovadirect.com on Azure
+// Container Apps + Neon since 2026-12-11; checkout switched off, no products listed (checked 2026-12-11). Screens are captures of the live site.
 export const cartnova: Venture = {
   slug: "cartnova",
   name: "CartNova Direct",
@@ -305,7 +305,7 @@ export const cartnova: Venture = {
   period: "Dec 2026 – Present",
   tagline: "A retailer that runs its own supply chain.",
   site: { label: "cartnovadirect.com", href: "https://cartnovadirect.com" },
-  shots: { desktop: "shots/cartnova-d.webp", mobile: "shots/cartnova-m.webp", alt: "CartNova storefront home page from the development build, on desktop and phone" },
+  shots: { desktop: "shots/cartnova-d.webp", mobile: "shots/cartnova-m.webp", alt: "CartNova storefront at cartnovadirect.com on desktop and phone" },
   overview: [
     "CartNova Direct is an online store for practical home, office and travel goods, for Health Aevum AI Inc. Customers buy from CartNova; independent suppliers and integrated dropshippers ship the orders.",
     "The software that decides who fulfils each order, at what cost and margin, is CartNova's own: products are kept separate from supplier offers, prices never fall below a margin floor, and every order and supplier purchase order moves through its own state machine.",
@@ -313,6 +313,7 @@ export const cartnova: Venture = {
   responsibilities:
     "I lead the product and designed and built the storefront, admin console, API, worker, pricing, fulfillment engine and supplier integrations.",
   metrics: [
+    { value: "Live", label: "storefront at cartnovadirect.com", source: "Azure Container Apps production deployment", checked: CHECKED },
     { value: "4", label: "apps: storefront, admin console, API, worker", source: "apps/ in the CartNova repo", checked: CHECKED },
     { value: "16", label: "shared packages", source: "packages/ in the CartNova repo", checked: CHECKED },
     { value: "54", label: "database tables", source: "Drizzle schema in packages/database", checked: CHECKED },
@@ -321,15 +322,15 @@ export const cartnova: Venture = {
     {
       id: "storefront",
       title: "Storefront",
-      status: "in-development",
-      summary: "Catalog, search, product pages, cart, checkout, order confirmation, order tracking, accounts, support and policy pages. Runs in development with simulated products, stock and payments.",
+      status: "verified",
+      summary: "Live at cartnovadirect.com: catalog, search, product pages, cart, order tracking, accounts, support and policy pages. No products are listed yet.",
       points: ["Catalog and search", "Cart and checkout", "Order tracking", "Accounts"],
     },
     {
       id: "checkout",
       title: "Server-side checkout",
       status: "in-development",
-      summary: "Prices, stock and totals are revalidated on the server; Stripe payments are confirmed only by verified webhooks, and live keys are refused outside production.",
+      summary: "Prices, stock and totals are revalidated on the server; Stripe payments are confirmed only by verified webhooks, and live keys are refused outside production. Switched off in production until live keys are added.",
       points: ["Stripe", "Verified webhooks", "No stored card data"],
     },
     {
@@ -368,10 +369,11 @@ export const cartnova: Venture = {
       points: ["Operations", "Finance", "Approvals", "Audit"],
     },
     {
-      id: "site",
-      title: "cartnovadirect.com",
-      status: "in-development",
-      summary: "The domain is registered and shows a launching-soon page; the store itself is not deployed yet.",
+      id: "infra",
+      title: "Production infrastructure",
+      status: "verified",
+      summary: "Storefront, API, admin and worker on Azure Container Apps with Neon PostgreSQL, Azure Communication Services email and a scripted deploy.",
+      points: ["Azure Container Apps", "Neon PostgreSQL", "Azure email"],
     },
     {
       id: "planned",
@@ -380,17 +382,17 @@ export const cartnova: Venture = {
       summary: "Supplier self-service, warehouse tools for owned stock, Printful and other providers, and AI recommendations behind human approval are planned and not built.",
     },
   ],
-  stack: ["TypeScript", "Fastify 5", "Next.js 16", "React 19", "PostgreSQL", "Drizzle ORM", "BullMQ", "Stripe"],
+  stack: ["TypeScript", "Fastify 5", "Next.js 16", "React 19", "PostgreSQL", "Drizzle ORM", "BullMQ", "Stripe", "Azure Container Apps", "Neon"],
   architecture: {
     groups: ["Surfaces", "API", "Fulfillment", "Data"],
     nodes: [
-      { id: "store", label: "Next.js storefront", group: "Surfaces", status: "in-development" },
+      { id: "store", label: "cartnovadirect.com", group: "Surfaces" },
       { id: "admin", label: "Admin console", group: "Surfaces", status: "in-development" },
       { id: "api", label: "Fastify API", group: "API", status: "in-development" },
       { id: "stripe", label: "Stripe", group: "API" },
       { id: "worker", label: "BullMQ worker", group: "Fulfillment", status: "in-development" },
       { id: "cj", label: "Supplier SDK · CJ", group: "Fulfillment", status: "in-development" },
-      { id: "pg", label: "PostgreSQL · outbox", group: "Data" },
+      { id: "pg", label: "Neon PostgreSQL · outbox", group: "Data" },
     ],
     edges: [
       ["store", "api"],
@@ -402,7 +404,7 @@ export const cartnova: Venture = {
     ],
   },
   statusNote:
-    "In development and not launched: cartnovadirect.com shows a launching-soon page, there are no real orders or live payments, and the repository is private.",
+    "Storefront live at cartnovadirect.com; checkout is switched off and no products are listed until live payment and supplier keys are connected and the catalog is imported. Repository is private.",
 };
 
 export const mtech: Venture = {
