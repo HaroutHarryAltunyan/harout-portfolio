@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://haroutharryaltunyan.github.io/harout-portfolio/sitemap.xml

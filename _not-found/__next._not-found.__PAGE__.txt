@@ -1,0 +1,30 @@
+2:"$Sreact.fragment"
+3:"/harout-portfolio/_next/static/chunks/31zm6oiva_d_t.js"
+4:I[39756,["$3"],"default"]
+5:I[37457,["$3"],"default"]
+a:I[22016,["$3"],""]
+b:I[97367,["$3"],"OutletBoundary"]
+c:"$Sreact.suspense"
+f:"ViewportBoundary"
+10:I[97367,["$3"],"$f"]
+11:"MetadataBoundary"
+12:I[97367,["$3"],"$11"]
+7:X
+7:C
+8:X
+9:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","section",null,{"className":"gutter flex min-h-[70vh] items-center","children":["$","div",null,{"className":"container-x","children":[["$","p",null,{"className":"eyebrow","children":"404"}],["$","h1",null,{"className":"display mt-4 text-5xl md:text-7xl","children":"Signal lost."}],["$","p",null,{"className":"mt-6 max-w-md text-silver","children":"This page doesn't exist. The rest of the system is still running."}],["$","$La",null,{"href":"/","className":"mt-8 inline-flex rounded-full bg-white px-6 py-3 text-sm font-medium text-obsidian","children":"Back to home"}]]}]}],null,["$","$Lb",null,{"children":["$","$c",null,{"name":"Next.MetadataOutlet","children":"$@d"}]}]]}],"p":"$@e","v":null,"s":"$8"}}]]
+1:[["children",{"s":"/_not-found","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@6","v":"$7","s":"$8"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L10",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#050508"}]]}],["$","$L12",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$c",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Harout Altunyan · Founder, AI Systems Architect, Full-Stack Engineer"}],["$","meta","1",{"name":"description","content":"Harout Altunyan is a Los Angeles technology founder and full-stack software engineer. Co-Founder & CTO of SAECULA, an AI health intelligence platform, and founder of HyeLynk, a community social platform, and of the Altunyan AI Hedge Fund, an AI-native quantitative research and paper-trading platform. He is also CEO/CTO of OXYLUS Technologies Inc., building OXYLUS, a research soil-water digital twin for agriculture, and runs Altunyan Digital, a digital engineering studio that builds websites and platforms for clients, including ADRI, an attorney-supervised legal operating system."}],["$","link","2",{"rel":"author","href":"https://haroutharryaltunyan.github.io/harout-portfolio"}],["$","meta","3",{"name":"author","content":"Harout Altunyan"}],["$","meta","4",{"name":"keywords","content":"Harout Altunyan,Harry Altunyan,AI Systems Architect,Full Stack Software Engineer,AI Engineer,Technology Founder,SAECULA founder,HyeLynk founder,Altunyan AI Hedge Fund,OXYLUS Technologies,AI quantitative research,Los Angeles software engineer"}],["$","link","5",{"rel":"canonical","href":"https://haroutharryaltunyan.github.io/harout-portfolio/_not-found/"}],["$","meta","6",{"property":"og:title","content":"Harout Altunyan · Founder, AI Systems Architect"}],["$","meta","7",{"property":"og:description","content":"Harout Altunyan is a Los Angeles technology founder and full-stack software engineer. Co-Founder & CTO of SAECULA, an AI health intelligence platform, and founder of HyeLynk, a community social platform, and of the Altunyan AI Hedge Fund, an AI-native quantitative research and paper-trading platform. He is also CEO/CTO of OXYLUS Technologies Inc., building OXYLUS, a research soil-water digital twin for agriculture, and runs Altunyan Digital, a digital engineering studio that builds websites and platforms for clients, including ADRI, an attorney-supervised legal operating system."}],["$","meta","8",{"property":"og:url","content":"https://haroutharryaltunyan.github.io/harout-portfolio/_not-found/"}],["$","meta","9",{"property":"og:site_name","content":"Harout Altunyan"}],["$","meta","10",{"property":"og:image","content":"https://haroutharryaltunyan.github.io/harout-portfolio/og.jpg"}],["$","meta","11",{"property":"og:image:width","content":"1200"}],["$","meta","12",{"property":"og:image:height","content":"630"}],["$","meta","13",{"property":"og:image:alt","content":"Harout Altunyan, Co-Founder & CTO of SAECULA"}],["$","meta","14",{"property":"og:type","content":"profile"}],["$","meta","15",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","16",{"name":"twitter:title","content":"Harout Altunyan · Founder, AI Systems Architect"}],["$","meta","17",{"name":"twitter:description","content":"Harout Altunyan is a Los Angeles technology founder and full-stack software engineer. Co-Founder & CTO of SAECULA, an AI health intelligence platform, and founder of HyeLynk, a community social platform, and of the Altunyan AI Hedge Fund, an AI-native quantitative research and paper-trading platform. He is also CEO/CTO of OXYLUS Technologies Inc., building OXYLUS, a research soil-water digital twin for agriculture, and runs Altunyan Digital, a digital engineering studio that builds websites and platforms for clients, including ADRI, an attorney-supervised legal operating system."}],"$L13","$L14","$L15"]}]}],null]}],"$L16"]}],"p":"$@17","v":null,"s":"$8"}},"a":"$@18","u":"$@19","b":"w6YC6sWRnHe-tpQKoVq33"}
+1a:I[27201,["$3"],"IconMark"]
+d:null
+13:["$","meta","18",{"name":"twitter:image","content":"https://haroutharryaltunyan.github.io/harout-portfolio/og.jpg"}]
+14:["$","link","19",{"rel":"icon","href":"/harout-portfolio/favicon.svg"}]
+15:["$","$L1a","20",{}]
+16:["$","meta",null,{"name":"next-size-adjust","content":""}]
+19:true
+8:300
+8:C
+18:0
+6:"$undefined"
+e:"$undefined"
+17:"$undefined"
